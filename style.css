@@ -1,0 +1,54 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f9fafc;
+}
+
+
+.hero-box {
+  background: url("light-bg.png") center/cover no-repeat;
+  border-radius: 40px;
+  border: 2px solid #4c7cf3;
+  position: relative;
+}
+
+
+.text-section h1 {
+  color: #3b1d8f;
+  font-size: 48px;
+}
+
+.text-section p {
+  color: #666;
+  max-width: 420px;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #4c7cf3, #3b5bdb);
+  border: none;
+}
+
+.mobile-img {
+  max-width: 260px;
+  position: relative;
+  z-index: 3;
+  margin-left: 50%;
+}
+
+.bg-shape {
+  position: absolute;
+  right: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 360px;
+  z-index: 1;
+}
+
+@media (max-width: 992px) {
+  .text-section h1 {
+    font-size: 36px;
+  }
+
+  .bg-shape {
+    display: none;
+  }
+}
